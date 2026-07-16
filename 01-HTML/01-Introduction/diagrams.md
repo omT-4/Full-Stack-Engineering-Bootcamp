@@ -250,3 +250,85 @@ Create HTML Element
 
 Add to DOM Tree
 ```
+# Lesson 1.5 Diagrams
+
+## Heading Hierarchy
+
+```text
+h1
+│
+├── h2
+│   ├── h3
+│   └── h3
+│
+└── h2
+```
+
+---
+
+## Browser Workflow
+
+```text
+Read HTML
+
+↓
+
+Parse Element
+
+↓
+
+Understand Meaning
+
+↓
+
+Create DOM Node
+
+↓
+
+Apply Default Browser Styles
+
+↓
+
+Render
+```
+
+---
+
+## Whitespace Collapsing
+
+```text
+HTML Source
+
+Hello
+
+
+World
+
+↓
+
+Browser
+
+↓
+
+Hello World
+```
+
+---
+
+## Meaning vs Appearance
+
+```text
+Semantic HTML
+
+↓
+
+Meaning
+
+↓
+
+Browser Interpretation
+
+↓
+
+Default Appearance
+```

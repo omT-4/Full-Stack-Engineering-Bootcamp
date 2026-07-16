@@ -1105,3 +1105,301 @@ An HTML element that does not require a closing tag because it cannot contain co
 # Lesson Summary
 
 HTML is built from elements. Each element has a specific purpose, may contain attributes, and forms part of a larger document structure. Understanding elements, attributes, nesting, and parent-child relationships is essential because every webpage, framework, and frontend library relies on these core HTML concepts.
+
+# Lesson 1.5 – Headings, Paragraphs & Text Formatting
+
+---
+
+# Why Learn This?
+
+A webpage is more than text displayed on a screen. HTML provides meaning to content so that browsers, search engines, screen readers, and developers can understand the structure of a document.
+
+This lesson focuses on semantic text elements that organize and describe content.
+
+---
+
+# Headings
+
+HTML provides six heading levels:
+
+```html
+<h1> ... </h1>
+<h2> ... </h2>
+<h3> ... </h3>
+<h4> ... </h4>
+<h5> ... </h5>
+<h6> ... </h6>
+```
+
+`<h1>` represents the main heading of a webpage.
+
+`<h2>`–`<h6>` represent sections and subsections with decreasing levels of importance.
+
+---
+
+# Why Headings Exist
+
+Headings solve the problem of document organization.
+
+Without headings:
+
+* Readers struggle to understand the document structure.
+* Screen readers cannot efficiently navigate sections.
+* Search engines have less information about the page structure.
+* Developers find documents harder to maintain.
+
+Headings create a logical hierarchy rather than simply making text larger.
+
+---
+
+# Heading Hierarchy
+
+Example:
+
+```text
+Learning HTML (h1)
+│
+├── Introduction (h2)
+│
+├── HTML Basics (h2)
+│   ├── Tags (h3)
+│   ├── Elements (h3)
+│   └── Attributes (h3)
+│
+└── Conclusion (h2)
+```
+
+Best practice is to have one primary `<h1>` representing the main topic of the page, followed by appropriately nested heading levels.
+
+---
+
+# Semantic HTML
+
+Semantic HTML means choosing elements based on their meaning rather than their appearance.
+
+Example:
+
+```html
+<h1>Latest News</h1>
+```
+
+The browser understands this as the primary heading of the page.
+
+Using CSS to make a paragraph look large does **not** change its meaning.
+
+---
+
+# Paragraphs
+
+Paragraphs group related sentences into one semantic unit.
+
+Example:
+
+```html
+<p>
+HTML provides the structure of a webpage.
+</p>
+```
+
+The browser interprets this as a paragraph, not simply as text with spacing.
+
+---
+
+# Browser Processing
+
+Example:
+
+```html
+<p>Hello World</p>
+```
+
+Browser workflow:
+
+1. Parse the `<p>` element.
+2. Create a paragraph element.
+3. Apply default browser styles.
+4. Render the paragraph.
+
+Meaning is interpreted before appearance.
+
+---
+
+# Whitespace Collapsing
+
+Browsers collapse multiple spaces, tabs, and line breaks into a single space when rendering normal HTML text.
+
+Example:
+
+HTML source:
+
+```html
+<p>
+Hello
+
+
+World
+</p>
+```
+
+Rendered output:
+
+```text
+Hello World
+```
+
+Pressing Enter in the HTML source code does **not** automatically create a new visible line.
+
+---
+
+# Line Break
+
+```html
+<br>
+```
+
+Purpose:
+
+Explicitly starts a new line.
+
+`<br>` is a **void element**, so it does not require a closing tag.
+
+Use `<br>` only when a real line break is part of the content (for example, addresses or poetry), not to create visual spacing.
+
+---
+
+# Horizontal Rule
+
+```html
+<hr>
+```
+
+Represents a thematic break between sections of content.
+
+Browsers typically render it as a horizontal line, but its semantic meaning is the separation of topics.
+
+`<hr>` is also a void element.
+
+---
+
+# Bold vs Strong
+
+## `<b>`
+
+Purpose:
+
+Visual presentation only.
+
+Meaning:
+
+Display text in bold.
+
+---
+
+## `<strong>`
+
+Purpose:
+
+Semantic importance.
+
+Meaning:
+
+The enclosed content carries strong importance.
+
+Browsers usually render `<strong>` as bold, but the semantic meaning is what matters.
+
+---
+
+# Italic vs Emphasis
+
+## `<i>`
+
+Purpose:
+
+Visual presentation only.
+
+Meaning:
+
+Display text in italics.
+
+---
+
+## `<em>`
+
+Purpose:
+
+Semantic emphasis.
+
+Meaning:
+
+The enclosed content should receive emphasis.
+
+Browsers usually render `<em>` in italics, but the emphasis is the important part.
+
+---
+
+# Appearance vs Meaning
+
+| Element    | Meaning             | Default Appearance |
+| ---------- | ------------------- | ------------------ |
+| `<h1>`     | Main heading        | Large bold text    |
+| `<p>`      | Paragraph           | Paragraph spacing  |
+| `<strong>` | Strong importance   | Bold               |
+| `<b>`      | Bold presentation   | Bold               |
+| `<em>`     | Emphasis            | Italic             |
+| `<i>`      | Italic presentation | Italic             |
+| `<br>`     | Line break          | New line           |
+| `<hr>`     | Thematic break      | Horizontal rule    |
+
+---
+
+# Engineering Bridge (DSA ↔ Full-Stack)
+
+## Tree
+
+Heading hierarchy contributes to the HTML document structure, which becomes part of the DOM Tree.
+
+---
+
+## Stack
+
+Nested HTML elements continue to follow Last-In, First-Out (LIFO) behavior during parsing.
+
+---
+
+# New Engineering Terms
+
+## Heading Hierarchy
+
+The logical organization of headings from `<h1>` to `<h6>`.
+
+---
+
+## Semantic HTML
+
+Using HTML elements according to their meaning rather than their appearance.
+
+---
+
+## Whitespace Collapsing
+
+The browser's behavior of converting consecutive spaces, tabs, and line breaks into a single space during rendering.
+
+---
+
+## Text Semantics
+
+Describing the meaning of text instead of only its visual appearance.
+
+---
+
+# Key Takeaways
+
+* Headings organize documents into a logical hierarchy.
+* `<h1>` represents the primary heading of a page.
+* Paragraphs group related ideas into semantic units.
+* Browsers collapse extra whitespace by default.
+* `<br>` creates an intentional line break.
+* `<hr>` represents a thematic break.
+* `<strong>` and `<em>` describe meaning.
+* `<b>` and `<i>` describe appearance.
+* In HTML, **meaning comes before appearance**.
